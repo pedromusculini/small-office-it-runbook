@@ -1,0 +1,7 @@
+# Real inventory data must never be published
+*.csv
+!analysis/sample_inventory.csv
+.env
+__pycache__/
+CONTEXTO.md
+PROJETOS.md

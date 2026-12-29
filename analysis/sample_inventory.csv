@@ -1,0 +1,4 @@
+"Date","ComputerName","Manufacturer","Model","Serial","OS","CPU","RamGB","Disks","IPv4","LastBoot"
+"2026-12-28 09:00","PC-SAMPLE-01","ExampleCo","Desktop A","SAMPLE001","Microsoft Windows 11 Pro (build 26100)","Example CPU i5","16","C: 476GB total / 210GB free","192.168.20.51","2026-12-27 08:10"
+"2026-12-28 09:05","PC-SAMPLE-02","ExampleCo","Desktop B","SAMPLE002","Microsoft Windows 10 Pro (build 19045)","Example CPU i3","4","C: 222GB total / 18GB free","192.168.20.52","2026-11-20 07:55"
+"2026-12-28 09:12","PC-SAMPLE-03","ExampleCo","Laptop C","SAMPLE003","Microsoft Windows 11 Pro (build 26100)","Example CPU i7","32","C: 930GB total / 600GB free; D: 100GB total / 5GB free","192.168.20.53","2026-12-28 08:00"
